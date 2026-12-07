@@ -1,0 +1,26 @@
+# Qt Creator / qmake build artifacts
+*.pro.user*
+.qmake.stash
+Makefile
+Makefile.Debug
+Makefile.Release
+debug/
+release/
+build*/
+ui_*.h
+moc_*.cpp
+moc_predefs.h
+qrc_*.cpp
+object_script.*
+*.o
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.exe
+
+# IDE / OS
+.vscode/
+.DS_Store
+Thumbs.db

@@ -24,3 +24,4 @@ object_script.*
 .vscode/
 .DS_Store
 Thumbs.db
+desktop.ini
